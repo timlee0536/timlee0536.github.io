@@ -1,0 +1,273 @@
+/* styles.css */
+html {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  scroll-behavior: smooth;
+  cursor: none;
+}
+
+#custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(240, 240, 240, 0.5); /* Semi-transparent black */
+  border-radius: 50%; /* Circular shape */
+  pointer-events: none; /* Ensure it doesn't interfere with clicks */
+  transform: translate(-50%, -50%); /* Center the cursor */
+  transition: transform 0.1s ease, width 0.1s ease, height 0.1s ease; /* Smooth transitions */
+  z-index: 9999; /* Ensure it's on top of everything */
+}
+
+.title {
+  text-align: left;
+  padding-top: 25px;
+  margin-top: 25px;
+}
+
+.logo {
+  margin-left: 40px;
+}
+
+.logo img {
+  width: 50%;
+  height: 50%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Center items vertically */
+  background-color: #000;
+  padding: 10px 20px; /* Adjust padding as needed */
+  position: fixed; /* Fix the navbar to the top */
+  top: 0; /* Position it at the top */
+  width: 100%; /* Full width */
+  z-index: 1000; /* Ensure it stays above other content */
+  left: 0;
+  right: 0;
+  margin-bottom: 50px;
+}
+
+.nav-links {
+  list-style: none; /* Remove bullet points */
+  display: flex; /* Use flex for the list */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  font-size: 17px;
+  padding-right: 20px;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.nav-links li {
+  margin-left: 20px; /* Space between links */
+}
+
+.nav-links a {
+  color: white;
+  transition: 300ms;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: gold;
+  transition: 300ms;
+}
+
+.content {
+  padding-top: 50px;
+  padding-top: 5vh;
+  margin-left: 10vw;
+  margin-right: 10vw;
+  margin-top: 50px;
+}
+
+.name {
+  color: gold;
+}
+
+.simple {
+  font-weight: 200;
+}
+
+.pricing-container {
+  display: flex; /* Use flexbox for layout */
+  justify-content: center; /* Center the boxes */
+  align-items: flex-start; /* Align boxes at the top */
+  padding: 20px;
+  gap: 20px; /* Space between boxes */
+  margin-bottom: 100px;
+}
+
+.pricing-box {
+  background-color: #121212; /* White background for boxes */
+  border: 2px solid gold; /* Light border */
+  border-radius: 8px; /* Rounded corners */
+  padding: 20px; /* Padding inside boxes */
+  text-align: center; /* Center text */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  width: 300px; /* Fixed width for boxes */
+}
+
+.price {
+  font-size: 24px; /* Larger font for price */
+  font-weight: bold; /* Bold text */
+  margin: 10px 0; /* Margin for spacing */
+}
+
+ul {
+  list-style: none; /* Remove bullet points */
+  padding: 0; /* Remove padding */
+  margin: 10px 0; /* Margin for spacing */
+}
+
+ul li {
+  margin: 5px 0; /* Space between features */
+}
+
+button {
+  background-color: gold; /* Button color */
+  color: black; /* Button text color */
+  border: none; /* Remove border */
+  border-radius: 5px; /* Rounded corners */
+  padding: 10px 15px; /* Padding inside button */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s; /* Smooth color transition */
+  transition: 300ms;
+}
+
+.banner {
+  background-color: gold;
+  width: 100%;
+  padding: 10px 0px;
+  color: #000000;
+  border-radius: 8px;
+  margin-top: 0px;
+}
+
+.prime:hover {
+  background-color: white; /* Darker button color on hover */
+  color: #000000;
+  font-weight: bold;
+  font-size: 125%;
+  transform: 300ms;
+  border: 2px solid gold;
+}
+
+.normal:hover {
+  background-color: white; /* Darker button color on hover */
+  color: #000000;
+  font-weight: bold;
+  font-size: 125%;
+  transform: 300ms;
+}
+
+#price-box {
+  background-color: white;
+  color: black;
+  font-weight: 600;
+}
+
+.contact {
+  text-align: left;
+  margin-left: 10vw;
+}
+
+#contactsection {
+  background-color: rgba(255, 215, 0, 1);
+  background-size: 100%;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  margin-right: 0vw;
+  padding-left: 10vw;
+  padding-bottom: 10px;
+  color: #000000;
+  margin-bottom: 20px;
+  padding-top: 10px;
+}
+
+.type {
+  font-weight: bold;
+}
+
+.typename {
+  font-weight: lighter;
+  text-decoration: none;
+  color: black;
+}
+
+.footer-section {
+  bottom: 0;
+  text-align: center;
+}
+
+/* Media Queries for Responsive Text */
+@media (max-width: 1200px) {
+  .box {
+    font-size: 1.8rem; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  .box {
+    font-size: 1.5rem; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  .box {
+    font-size: 1.2rem; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  .box {
+    font-size: 1rem; /* Smallest font size */
+  }
+}
+
+@media (max-width: 1200px) {
+  body {
+    font-size: 16px; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 15px; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 13px; /* Smallest font size */
+  }
+  .pricing-container {
+    flex-direction: column; /* Stack cards in a column */
+    align-items: center; /* Center cards horizontally */
+  }
+
+  .pricing-box {
+    width: 90%; /* Make cards take up more width on small screens */
+    max-width: 300px; /* Optional: Set a max width for cards */
+  }
+}
+
+#textme {
+  text-decoration-line: none;
+  color: black;
+}

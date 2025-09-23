@@ -1,0 +1,193 @@
+html {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  scroll-behavior: smooth;
+}
+
+.title {
+  text-align: left;
+  padding-top: 25px;
+  margin-top: 25px;
+}
+
+.logo {
+  margin-left: 40px;
+}
+
+.logo img {
+  width: 50%;
+  height: 50%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Center items vertically */
+  background-color: #000;
+  padding: 10px 20px; /* Adjust padding as needed */
+  position: fixed; /* Fix the navbar to the top */
+  top: 0; /* Position it at the top */
+  width: 100%; /* Full width */
+  z-index: 1000; /* Ensure it stays above other content */
+  left: 0;
+  right: 0;
+  margin-bottom: 20px;
+}
+
+.nav-links {
+  list-style: none; /* Remove bullet points */
+  display: flex; /* Use flex for the list */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  font-size: 17px;
+  padding-right: 20px;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.nav-links li {
+  margin-left: 20px; /* Space between links */
+}
+
+.nav-links a {
+  color: white;
+  transition: 300ms;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: gold;
+  transition: 300ms;
+}
+
+/* Media Queries for Responsive Text */
+@media (max-width: 1200px) {
+  .box {
+    font-size: 1.8rem; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  .box {
+    font-size: 1.5rem; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  .box {
+    font-size: 1.2rem; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  .box {
+    font-size: 1rem; /* Smallest font size */
+  }
+}
+
+@media (max-width: 1200px) {
+  body {
+    font-size: 16px; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 15px; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 13px; /* Smallest font size */
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  margin-left: 10vw;
+  margin-right: 10vw;
+  margin-top: 100px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column; /* Arrange items in a column */
+  gap: 20px; /* Space between items */
+}
+
+.flexbox-item {
+  display: flex; /* Create a flex container */
+  justify-content: space-between; /* Space between link and image */
+  align-items: center; /* Center items vertically */
+  padding: 10px;
+  border: 3px solid gold; /* Optional: border for visual separation */
+  border-radius: 5px; /* Optional: rounded corners */
+}
+
+.link {
+  text-decoration: none;
+  color: white; /* Link color */
+  font-weight: bold;
+}
+
+.description {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.image {
+  width: 10vw; /* Set a width for the image */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 5px;
+  min-width: 100px;
+  transition: 300ms;
+}
+
+.image:hover {
+  width: 20vw;
+  height: auto;
+  border-radius: 5px;
+  transition: 300ms;
+}
+
+.contact {
+  text-align: left;
+  margin-left: 10vw;
+}
+
+#contactsection {
+  background-color: rgba(255, 215, 0, 1);
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  padding-left: 10vw;
+  padding-bottom: 10px;
+  color: #000000;
+  margin-bottom: 0;
+  padding-top: 10px;
+}
+
+.type {
+  font-weight: bold;
+}
+
+.typename {
+  font-weight: lighter;
+  text-decoration: none;
+  color: black;
+}

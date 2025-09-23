@@ -1,0 +1,198 @@
+html {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  scroll-behavior: smooth;
+}
+
+.title {
+  padding-top: 40px;
+  margin-top: 40px;
+}
+
+.logo {
+  margin-left: 40px;
+}
+
+.logo img {
+  width: 50%;
+  height: 50%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Center items vertically */
+  background-color: #000;
+  padding: 10px 20px; /* Adjust padding as needed */
+  position: fixed; /* Fix the navbar to the top */
+  top: 0; /* Position it at the top */
+  width: 100%; /* Full width */
+  z-index: 1000; /* Ensure it stays above other content */
+  left: 0;
+  right: 0;
+  margin-bottom: 20px;
+}
+
+.nav-links {
+  list-style: none; /* Remove bullet points */
+  display: flex; /* Use flex for the list */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  font-size: 17px;
+  padding-right: 20px;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.nav-links li {
+  margin-left: 20px; /* Space between links */
+}
+
+.nav-links a {
+  color: white;
+  transition: 300ms;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: gold;
+  transition: 300ms;
+}
+
+.content {
+  padding-top: 30px;
+  padding-top: 5vh;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+/* Media Queries for Responsive Text */
+@media (max-width: 1200px) {
+  .box {
+    font-size: 1.8rem; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  .box {
+    font-size: 1.5rem; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  .box {
+    font-size: 1.2rem; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  .box {
+    font-size: 1rem; /* Smallest font size */
+  }
+}
+
+@media (max-width: 1200px) {
+  body {
+    font-size: 16px; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 15px; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 13px; /* Smallest font size */
+  }
+}
+
+.contact {
+  text-align: left;
+  margin-left: 10vw;
+}
+
+#contactsection {
+  background-color: rgba(255, 215, 0, 1);
+  background-size: 100%;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  margin-right: 0vw;
+  padding-left: 10vw;
+  padding-bottom: 10px;
+  color: #000000;
+  margin-bottom: 20px;
+  padding-top: 10px;
+}
+
+.type {
+  font-weight: bold;
+}
+
+.typename {
+  font-weight: lighter;
+  text-decoration: none;
+  color: black;
+}
+
+.link {
+  text-decoration: none;
+  color: #ffffff;
+  transition: 200ms;
+}
+
+.link:hover {
+  background: linear-gradient(45deg, #8a3ab9, #bc2a8d, #fccc63, #fbad50);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent; /* Hide the original text color */
+}
+
+.button {
+  background-color: gold;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+  transition: 500ms;
+}
+
+.button:hover {
+  padding: 10px 30vw;
+  transition: 500ms;
+  background-color: black;
+  border-color: gold;
+  border-width: 5px;
+  border: 5px solid gold;
+  color: gold;
+}
+
+.disclaimer {
+  font-weight: bold;
+}
+
+.foot {
+  background-color: gold;
+  color: #000000;
+  background-size: 100vw;
+  padding-bottom: 20px;
+  margin-bottom: 0px;
+  padding-top: 30px;
+  align-content: center;
+}

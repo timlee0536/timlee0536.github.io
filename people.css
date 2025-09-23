@@ -1,0 +1,342 @@
+html {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  scroll-behavior: smooth;
+}
+
+.title {
+  text-align: left;
+  padding-top: 25px;
+  margin-top: 25px;
+}
+
+.logo {
+  margin-left: 40px;
+}
+
+.logo img {
+  width: 50%;
+  height: 50%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Center items vertically */
+  background-color: #000;
+  padding: 10px 20px; /* Adjust padding as needed */
+  position: fixed; /* Fix the navbar to the top */
+  top: 0; /* Position it at the top */
+  width: 100%; /* Full width */
+  z-index: 1000; /* Ensure it stays above other content */
+  left: 0;
+  right: 0;
+  margin-bottom: 20px;
+}
+
+.nav-links {
+  list-style: none; /* Remove bullet points */
+  display: flex; /* Use flex for the list */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  font-size: 17px;
+  padding-right: 20px;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.nav-links li {
+  margin-left: 20px; /* Space between links */
+}
+
+.nav-links a {
+  color: white;
+  transition: 300ms;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: gold;
+  transition: 300ms;
+}
+
+.content {
+  padding-top: 30px;
+  padding-top: 5vh;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.titles {
+  margin-bottom: 0px;
+  margin-top: 40px;
+}
+
+.introduction {
+  text-align: left;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  padding-top: 25px;
+}
+
+.name {
+  font-weight: bolder;
+  color: gold;
+  font-family: "Roboto", sans-serif;
+}
+
+.button {
+  background-color: gold;
+  border: none;
+  color: black;
+  padding: 2px 10px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 100ms;
+  font-size: 25px;
+}
+
+.button:hover {
+  border-radius: 10px;
+  transition: 300ms;
+  background-color: black;
+  color: gold;
+  outline-color: gold;
+  outline-width: 10px;
+  border-color: gold;
+}
+
+#intro {
+  background-color: rgba(255, 215, 0, 0.25);
+  background-size: 100%;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  margin-right: -10vw;
+  padding-left: 10vw;
+}
+
+#explain {
+  text-align: right;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+#logodesign {
+  text-align: right;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+#chicken {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 700;
+  font-style: normal;
+  color: gold;
+}
+
+.PP {
+  margin-left: 10vw;
+  margin-right: 10vw;
+  text-align: left;
+}
+
+.paragraph {
+  margin-bottom: 25px;
+}
+
+.container {
+  display: flex; /* Use flexbox for layout */
+  flex-direction: column; /* Arrange items in a column */
+  gap: 20px; /* Space between the boxes */
+  margin-left: 10vw;
+  margin-right: 10vw;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 100%; /* Full width of the container */
+  height: calc(10vw); /* Height is 1/5 of the width (20% of viewport width) */
+  background-color: gold; /* Box color */
+  border-radius: 8px; /* Optional: rounded corners */
+  display: flex; /* Use flexbox for the box */
+  align-items: center; /* Center items vertically */
+  padding-left: 20px; /* Add some left padding for text */
+  color: #000000; /* Text color */
+  font-size: calc(5vh); /* Font size */
+  font-weight: 700;
+  transition: 2000ms;
+}
+
+.box:hover {
+  background-color: #000000;
+  color: gold;
+  transition: 300ms;
+}
+
+/* Media Queries for Responsive Text */
+@media (max-width: 1200px) {
+  .box {
+    font-size: 1.8rem; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  .box {
+    font-size: 1.5rem; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  .box {
+    font-size: 1.2rem; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  .box {
+    font-size: 1rem; /* Smallest font size */
+  }
+}
+
+@media (max-width: 1200px) {
+  body {
+    font-size: 16px; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 15px; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 13px; /* Smallest font size */
+    .team-container {
+      flex-direction: column; /* Stack cards in a column */
+      align-items: center; /* Center cards horizontally */
+    }
+
+    .team-card {
+      width: 90%; /* Make cards take up more width on small screens */
+      max-width: 300px; /* Optional: Set a max width for cards */
+    }
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #000000; /* Light background color */
+}
+
+.team-section {
+  text-align: center; /* Center the section title */
+  margin: 40px 0; /* Margin around the section */
+  padding-top: 20px;
+  transition: 300ms;
+  padding-bottom: 10px;
+}
+
+.team-container {
+  display: flex; /* Use flexbox to align cards */
+  justify-content: center; /* Center the cards */
+  gap: 20px; /* Space between cards */
+}
+
+.team-card {
+  background-color: #000000; /* White background for cards */
+  border: 1px solid gold; /* Light border */
+  border-radius: 8px; /* Rounded corners */
+  border-width: 5px;
+  padding: 20px; /* Padding inside the card */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  width: 200px; /* Fixed width for cards */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+  position: relative; /* Position for absolute child */
+  overflow: hidden; /* Hide overflow for description */
+  padding-bottom: 10px;
+}
+
+.team-card:hover {
+  transform: scale(1.1); /* Enlarge card on hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Increase shadow on hover */
+  background-color: rgb(216, 184, 0);
+  transition: 300ms;
+}
+
+.team-card img {
+  border-radius: 50%; /* Circular image */
+  width: 100px; /* Fixed width for images */
+  height: 100px; /* Fixed height for images */
+  object-fit: cover; /* Cover the area without distortion */
+  border: 3px solid gold;
+}
+
+h3 {
+  margin: 10px 0 5px; /* Margin for the name */
+}
+
+.name {
+  color: #6; /* Gray color for the job title */
+}
+
+.description {
+  opacity: 0; /* Start hidden */
+  transform: translateY(10px); /* Slightly move down */
+  transition: opacity 0.3s ease, transform 0.3s ease; /* Smooth transition */
+  margin-top: 20px; /* Space above description */
+  color: #000000;
+  font-size: 15px;
+}
+
+.team-card:hover .description {
+  opacity: 1; /* Fully visible */
+  transform: translateY(0); /* Move to original position */
+}
+
+.contact {
+  text-align: left;
+  margin-left: 10vw;
+}
+
+#contactsection {
+  background-color: rgba(255, 215, 0, 1);
+  background-size: 100%;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  margin-right: 0vw;
+  padding-left: 10vw;
+  padding-bottom: 10px;
+  color: #000000;
+  margin-bottom: 20px;
+  padding-top: 10px;
+}
+
+.type {
+  font-weight: bold;
+}
+
+.typename {
+  font-weight: lighter;
+  text-decoration: none;
+  color: black;
+}

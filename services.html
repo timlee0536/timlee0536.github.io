@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Yellow Designs</title>
+    <link rel="stylesheet" href="services.css" />
+    <link rel="icon" type="image/png" href="weblogo.png" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html" class="logo>">
+          <img src="weblogo.png" alt="Logo" class="logo" />
+        </a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="about-yellow.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="people.html">Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class=content>
+      <div class="information">
+        <h2>
+          <span class="name">Y<span class="simple">ellow</span></span>D<span class="simple">esigns</span> Services and Pricing
+        </h2>
+        <p>
+          Each tier is a continuation of the previous ones. Please choose according to your needs.
+        </p>
+      </div>
+    <div class="pricing-container">
+        <div class="pricing-box">
+            <h2>Essential Plan</h2>
+            <p class="price">$100+*</p>
+            <ul>
+                <li>A Fully Designed and Developed Landing Page</li>
+                <li>Each Image is $20</li>
+                <li>First Image is Free</li>
+                <li>Videos will be based on the quality</li>
+                <li>Animations will be determined based on quality and complexity</li>
+            </ul>
+            <button class="normal">
+              <a href="mailto:timlee0536@gmail.com?subject=I would like to purchase the Essential Plan&body=Please write more deatils about the website you want to make"id="textme">
+              Choose Plan
+              </a>
+            </button>
+        </div>
+        <div class="pricing-box" id=price-box>
+          <h2 class="banner">Best Value</h2>
+            <h2>Standard Plan</h2>
+            <p class="price">$100+/page*</p>
+            <ul>
+                <li>A fully built website</li>
+                <li>First image is free</li>
+                <li>Bundles of 5 | Every 5 image, you get 1 of them for free</li>
+                <li>Client to Website communication</li>
+                <li>Company phone number provided</li>
+                <li>Text message updates available</li>
+                <li>Over 5 pages, 10% off each page<li>
+            </ul>
+            <button class="prime">
+              <a href="mailto:timlee0536@gmail.com?subject=I would like to purchase the Standard Plan&body=Please write more deatils about the website you want to make" id="textme">
+                Choose Plan
+              </a></button>
+        </div>
+        <div class="pricing-box">
+            <h2>Premium Plan</h2>
+            <p class="price">$150/page*</p>
+            <ul>
+                <li>Quickest communication with developers</li>
+                <li>More tedious Design process</li>
+                <li>Best developers on call</li>
+                <li>Animations added</li>
+                <li>Each animation will be $50</li>
+                <li>Every 5 animation gets one for free</li>
+            </ul>
+            <button class="normal">
+              <a href="mailto:timlee0536@gmail.com?subject=I would like to purchase the Premium Plan&body=Please write more deatils about the website you want to make" id="textme">
+              Choose Plan
+              </a></button>
+        </div>
+    </div>
+    <p class="disclaimer">
+      *Disclaimer: The prices are a service fee. There might be labor costs that will be added on after initial discussions
+    </p>
+    </div>
+    <div id="contactsection">
+      <h1 class="contact" id="contact">
+        Contact
+      </h1>
+      <p class="type">
+        Phone | <a href="tel:+1 571-292-6082" class="typename">(571) 292 6082</a><br>
+        eMail | <a href="mailto:timlee0536@gmail.com?subject=New Wesite&body=Instert Design and Development plans" class="typename">@timlee0536@gmail.com</a><br>
+        LinkedIn | <a href="www.linkedin.com/in/timothy-lee-133932177" class="typename">timothy-lee</a><br>
+        Instagram | <a href="https://www.instagram.com/tim_chan_lee/" class="typename">@tim_chan_lee</a><br>
+      </p>
+      </div>
+      <footer>
+        <div class="footer-section">
+          <p>&copy; 2024 YellowDesigns<br>
+            All Rights Reserved
+          </p>
+      </footer>
+    </div>
+    <div id="custom-cursor"></div>
+    <script>
+    const cursor = document.getElementById('custom-cursor');
+
+// Create a canvas to sample pixel colors
+const canvas = document.createElement('canvas');
+const ctx = canvas.getContext('2d', { willReadFrequently: true });
+
+document.addEventListener('mousemove', (e) => {
+  // Move the custom cursor
+  cursor.style.left = `${e.clientX}px`;
+  cursor.style.top = `${e.clientY}px`;
+
+  // Sample the color under the cursor
+  const x = e.clientX;
+  const y = e.clientY;
+
+  // Draw the webpage onto the canvas
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  ctx.drawImage(document.documentElement, 0, 0);
+
+  // Get the pixel color at the cursor's position
+  const pixel = ctx.getImageData(x, y, 1, 1).data;
+
+  // Calculate the opposite color
+  const oppositeColor = `rgba(${255 - pixel[0]}, ${255 - pixel[1]}, ${255 - pixel[2]}, 0.5)`;
+
+  // Apply the opposite color to the cursor
+  cursor.style.backgroundColor = oppositeColor;
+});
+//Gets rid of the .html extention
+  history.replaceState("", "", "services");
+</script>
+  </body>
+</html>

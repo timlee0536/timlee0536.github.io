@@ -1,0 +1,356 @@
+html {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  scroll-behavior: smooth;
+}
+
+.title {
+  text-align: left;
+  padding-top: 25px;
+  margin-top: 25px;
+}
+
+.logo {
+  margin-left: 40px;
+}
+
+.logo img {
+  width: 50%;
+  height: 50%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Center items vertically */
+  background-color: #000;
+  padding: 10px 20px; /* Adjust padding as needed */
+  position: fixed; /* Fix the navbar to the top */
+  top: 0; /* Position it at the top */
+  width: 100%; /* Full width */
+  z-index: 1000; /* Ensure it stays above other content */
+  left: 0;
+  right: 0;
+  margin-bottom: 20px;
+}
+
+.nav-links {
+  list-style: none; /* Remove bullet points */
+  display: flex; /* Use flex for the list */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  font-size: 17px;
+  padding-right: 20px;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.nav-links li {
+  margin-left: 20px; /* Space between links */
+}
+
+.nav-links a {
+  color: white;
+  transition: 300ms;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: gold;
+  transition: 300ms;
+}
+
+.content {
+  padding-top: 30px;
+  padding-top: 5vh;
+  margin-left: 10vw;
+  margin-right: 10vw;
+}
+
+.titles {
+  margin-bottom: 0px;
+  margin-top: 40px;
+}
+
+.introduction {
+  text-align: left;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  padding-top: 25px;
+}
+
+.name {
+  font-weight: bolder;
+  color: gold;
+  font-family: "Roboto", sans-serif;
+}
+
+.button {
+  background-color: gold;
+  border: none;
+  color: black;
+  padding: 2px 10px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 100ms;
+  font-size: 25px;
+}
+
+.button:hover {
+  border-radius: 10px;
+  transition: 300ms;
+  background-color: black;
+  color: gold;
+  outline-color: gold;
+  outline-width: 10px;
+  border-color: gold;
+}
+
+#intro {
+  background-color: rgba(255, 215, 0, 0.375);
+  background-size: 100%;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  margin-right: -10vw;
+  padding-left: 10vw;
+}
+
+#explain {
+  text-align: right;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+#logodesign {
+  text-align: right;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+#chicken {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 700;
+  font-style: normal;
+  color: gold;
+}
+
+.PP {
+  margin-left: 10vw;
+  margin-right: 10vw;
+  text-align: left;
+}
+
+.paragraph {
+  margin-bottom: 25px;
+}
+
+.container {
+  display: flex; /* Use flexbox for layout */
+  flex-direction: column; /* Arrange items in a column */
+  gap: 20px; /* Space between the boxes */
+  margin-left: 10vw;
+  margin-right: 10vw;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 100%; /* Full width of the container */
+  height: calc(10vw); /* Height is 1/5 of the width (20% of viewport width) */
+  background-color: gold; /* Box color */
+  border-radius: 8px; /* Optional: rounded corners */
+  display: flex; /* Use flexbox for the box */
+  align-items: center; /* Center items vertically */
+  padding-left: 20px; /* Add some left padding for text */
+  color: #000000; /* Text color */
+  font-size: calc(5vh); /* Font size */
+  font-weight: 700;
+  transition: 200ms;
+}
+
+.box:hover {
+  background-color: #000000;
+  color: gold;
+  transition: 300ms;
+}
+
+/* Media Queries for Responsive Text */
+@media (max-width: 1200px) {
+  .box {
+    font-size: 1.8rem; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  .box {
+    font-size: 1.5rem; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  .box {
+    font-size: 1.2rem; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  .box {
+    font-size: 1rem; /* Smallest font size */
+  }
+}
+
+@media (max-width: 1200px) {
+  body {
+    font-size: 16px; /* Slightly smaller font size */
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 15px; /* Smaller font size */
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Even smaller font size */
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 13px; /* Smallest font size */
+  }
+  .nav-list {
+    display: none; /* Hide the menu items by default */
+    flex-direction: column; /* Stack items vertically */
+    width: 100%; /* Full width */
+    background-color: #333; /* Dark background for dropdown */
+    position: absolute; /* Position it absolutely */
+    top: 60px; /* Position below the header */
+    left: 0; /* Align to the left */
+    z-index: 1; /* Ensure it appears above other content */
+  }
+
+  .nav-list.active {
+    display: flex; /* Show the menu items when active */
+  }
+
+  .menu-toggle {
+    display: flex; /* Show the menu toggle */
+  }
+}
+
+.PP {
+  padding-bottom: 20px;
+}
+
+.contact {
+  text-align: left;
+  margin-left: 10vw;
+}
+
+#contactsection {
+  background-color: rgba(255, 215, 0, 1);
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-left: -10vw;
+  padding-left: 10vw;
+  padding-bottom: 10px;
+  color: #000000;
+  margin-bottom: 0;
+  padding-top: 10px;
+}
+
+.type {
+  font-weight: bold;
+}
+
+.typename {
+  font-weight: lighter;
+  text-decoration: none;
+  color: black;
+}
+
+.design-link {
+  text-decoration: none;
+}
+
+/* Full-screen overlay */
+#loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 1s ease-in-out;
+}
+
+/* Loading ring */
+.loading-ring {
+  width: 60px;
+  height: 60px;
+  border: 4px solid rgba(255, 215, 0, 0.3);
+  border-top: 4px solid gold;
+  border-radius: 50%;
+  animation: spin-and-pulse 1.5s linear infinite;
+}
+
+/* Combined spin and pulse animation */
+@keyframes spin-and-pulse {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+/* Fade-in animation for the website */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Typing message styling */
+.typing-message {
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  margin-top: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid gold; /* Cursor effect */
+}
+
+/* Hide the main content initially */
+#content {
+  opacity: 0; /* Start fully transparent */
+  animation: fade-in 1s ease-in forwards;
+}
+
+.color {
+  color: gold;
+}
